@@ -1,0 +1,11 @@
+# NAME: github-copilot
+# SOURCE: MetaCubeX/meta-rules-dat (geo/geosite/github-copilot.list)
+# GENERATED-BY: SurgeForSxw/sync_upstream_rules.py
+# TOTAL: 7
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-workspace.githubnext.com
+DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com

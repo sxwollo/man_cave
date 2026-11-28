@@ -1,0 +1,9 @@
+# NAME: playstation
+# SOURCE: MetaCubeX/meta-rules-dat (geo/geosite/playstation.list)
+# GENERATED-BY: SurgeForSxw/sync_upstream_rules.py
+# TOTAL: 5
+DOMAIN-SUFFIX,playstation
+DOMAIN-SUFFIX,playstation.com
+DOMAIN-SUFFIX,playstation.net
+DOMAIN-SUFFIX,playstationnetwork.com
+DOMAIN-SUFFIX,sonyentertainmentnetwork.com

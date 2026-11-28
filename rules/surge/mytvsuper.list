@@ -1,0 +1,5 @@
+# NAME: mytvsuper
+# SOURCE: MetaCubeX/meta-rules-dat (geo/geosite/mytvsuper.list)
+# GENERATED-BY: SurgeForSxw/sync_upstream_rules.py
+# TOTAL: 1
+DOMAIN-SUFFIX,mytvsuper.com
