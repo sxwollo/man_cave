@@ -1,9 +1,0 @@
-# NAME: bahamut
-# SOURCE: MetaCubeX/meta-rules-dat (geo/geosite/bahamut.list)
-# GENERATED-BY: SurgeForSxw/sync_upstream_rules.py
-# TOTAL: 5
-DOMAIN,gamer2-cds.cdn.hinet.net
-DOMAIN,gamer-cds.cdn.hinet.net
-DOMAIN-SUFFIX,bahamut.akamaized.net
-DOMAIN-SUFFIX,bahamut.com.tw
-DOMAIN-SUFFIX,gamer.com.tw
