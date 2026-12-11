@@ -2,20 +2,20 @@ mixed-port: 7890
 mode: global
 log-level: info
 proxies:
-- name: proxy_192.168.67.114_9090
+- name: 🔍 抓包 192.168.67.114:9090
   type: http
   server: 192.168.67.114
   port: 9090
-- name: passthrough_192.168.67.114_7890
+- name: 🌐 代理 192.168.67.114:7890
   type: socks5
   server: 192.168.67.114
   port: 7890
   udp: true
-- name: proxy_192.168.67.204_9090
+- name: 🔍 抓包 192.168.67.204:9090
   type: http
   server: 192.168.67.204
   port: 9090
-- name: passthrough_192.168.67.204_7890
+- name: 🌐 代理 192.168.67.204:7890
   type: socks5
   server: 192.168.67.204
   port: 7890
@@ -24,10 +24,10 @@ proxy-groups:
 - name: GLOBAL
   type: select
   proxies:
-  - proxy_192.168.67.114_9090
-  - passthrough_192.168.67.114_7890
-  - proxy_192.168.67.204_9090
-  - passthrough_192.168.67.204_7890
+  - 🔍 抓包 192.168.67.114:9090
+  - 🌐 代理 192.168.67.114:7890
+  - 🔍 抓包 192.168.67.204:9090
+  - 🌐 代理 192.168.67.204:7890
   - DIRECT
 rules:
 - MATCH,GLOBAL
